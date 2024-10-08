@@ -2,12 +2,12 @@ Welcome to the pgp_dsba wiki!
 
 The repository contains the projects for my PGP DSBA program. 
 
-The projects are progressive in nature with respect to concepts covered.
+The projects are progressive with respect to the concepts covered.
 
 1. FoodHub
-2. ReCell
-3. InnHotels
-4. eNews
+2. eNews
+3. ReCell
+4. InnHotels
 5. EasyVisa
 6. ReneWind (Pending)
 7. (Pending)
