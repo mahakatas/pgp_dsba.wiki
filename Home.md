@@ -1,6 +1,6 @@
 Welcome to the pgp_dsba wiki!
 
-The repository contains the projects for my PGP DSBA program. 
+The repository contains the projects for my [PGP DSBA](https://www.mygreatlearning.com/eportfolio/susan-mahakata) . 
 
 The projects are progressive with respect to the concepts covered.
 
